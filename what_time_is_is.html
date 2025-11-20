@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interval</title>
+</head>
+<body>
+
+    <h1>What time is it?</h1>
+    <p id="time"></p>
+
+    <script>
+        // Select the element
+        let timeElement = document.querySelector('#time')
+
+        // Update every second
+        setInterval(() => {
+            let now = new Date()
+            timeElement.innerHTML = now.toLocaleTimeString()
+        }, 1000)
+    </script>
+
+</body>
+</html>
